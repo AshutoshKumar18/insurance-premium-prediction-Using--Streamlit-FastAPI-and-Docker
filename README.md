@@ -181,7 +181,6 @@ This design ensures:
 ## 👤 Author
 
 **Ashutosh Kumar Ranjan**
-Student | Machine Learning & Backend Enthusiast
 
 ---
 
