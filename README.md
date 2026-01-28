@@ -32,7 +32,7 @@ User → Streamlit UI → FastAPI API → ML Model → Prediction
 * **Backend**: FastAPI
 * **ML Model**: Scikit-learn (serialized `.pkl`)
 * **Validation & Features**: Pydantic models
-* **Deployment**: Docker / Docker Compose / AWS EC2 compatible
+* **Deployment**: Docker / AWS EC2 compatible
 
 ---
 
@@ -127,7 +127,7 @@ http://localhost:8501
 ## 🐳 Run Using Docker Compose (Recommended)
 
 ```bash
-docker-compose up --build
+docker -build Insurance_image
 ```
 
 * FastAPI → `http://localhost:8000`
